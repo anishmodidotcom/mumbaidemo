@@ -22,6 +22,8 @@ const config: Config = {
         "success-tint": "var(--success-tint)",
         warn: "var(--warn)",
         "warn-tint": "var(--warn-tint)",
+        danger: "var(--danger)",
+        "danger-tint": "var(--danger-tint)",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],

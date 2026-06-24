@@ -21,14 +21,16 @@ const demos: DemoCard[] = [
   {
     title: "Buy-Timing Intelligence",
     description:
-      "Signals on when to buy, built from price trends, supplier lead times, and demand. Coming soon.",
-    live: false,
+      "Reads feedstock, FX, and freight signals per product line, then makes one clear call: buy now, or wait.",
+    href: "/buy-timing",
+    live: true,
   },
   {
     title: "Demand and Inventory Forecasting",
     description:
-      "Forecasts demand and recommends stock levels per grade across your catalog. Coming soon.",
-    live: false,
+      "Forecasts demand per SKU, flags stockout risk and dead stock, and tells you exactly what to reorder.",
+    href: "/forecasting",
+    live: true,
   },
 ];
 

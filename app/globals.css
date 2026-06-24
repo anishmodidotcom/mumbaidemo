@@ -16,6 +16,8 @@
   --success-tint: #eaf6ee;
   --warn: #b8742a;
   --warn-tint: #fbf1e6;
+  --danger: #c0392b;
+  --danger-tint: #fbedec;
 }
 
 html {
